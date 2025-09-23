@@ -13,7 +13,7 @@ CREATE TABLE Produto (
 
 CREATE TABLE Cliente (
     Id_cliente int PRIMARY KEY,
-    CPF String,
+    CPF varchar(15),
     email varchar(50)
 );
 
